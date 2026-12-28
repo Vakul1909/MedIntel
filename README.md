@@ -2,7 +2,7 @@
 
 > **Intelligence for a Healthier Tomorrow.**
 > *Smarter Health Insights, Powered by AI.*
-![MedIntel landing page](docs/screenshots/01-landing.png)
+
 
 > **Medical disclaimer.** MedIntel is an educational machine-learning project and is not a medical diagnostic tool. Its predictions are not a substitute for professional medical evaluation. Please consult a qualified healthcare professional for medical advice.
 
