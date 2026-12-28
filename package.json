@@ -1,0 +1,36 @@
+{
+  "name": "medintel",
+  "version": "1.0.0",
+  "description": "MedIntel - AI-Powered Disease Prediction System (MERN + Flask + scikit-learn). College minor project by Team MedIntel.",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "dev": "concurrently -k -n ML,API,WEB -c cyan,blue,magenta \"npm run ml\" \"npm run server\" \"npm run client\"",
+    "ml": "node scripts/run-ml.js",
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "train": "node scripts/run-ml.js training/train_all.py",
+    "test:ml": "node scripts/run-ml.js -m pytest -q",
+    "test:server": "npm --prefix server test",
+    "test": "npm run test:ml && npm run test:server",
+    "build": "npm --prefix client run build"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "concurrently": "^10.0.7"
+  },
+  "private": true,
+  "type": "module",
+  "contributors": [
+    "Vakul Mittal",
+    "Kartik Garg",
+    "Vaibhav Ahluwalia",
+    "Amay Kumar Tiwary"
+    
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}

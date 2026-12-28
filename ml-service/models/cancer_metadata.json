@@ -1,0 +1,543 @@
+{
+  "disease": "Breast Cancer",
+  "key": "cancer",
+  "features": [
+    "radius_mean",
+    "texture_mean",
+    "perimeter_mean",
+    "area_mean",
+    "smoothness_mean",
+    "compactness_mean",
+    "concavity_mean",
+    "concave points_mean",
+    "symmetry_mean",
+    "fractal_dimension_mean",
+    "radius_se",
+    "texture_se",
+    "perimeter_se",
+    "area_se",
+    "smoothness_se",
+    "compactness_se",
+    "concavity_se",
+    "concave points_se",
+    "symmetry_se",
+    "fractal_dimension_se",
+    "radius_worst",
+    "texture_worst",
+    "perimeter_worst",
+    "area_worst",
+    "smoothness_worst",
+    "compactness_worst",
+    "concavity_worst",
+    "concave points_worst",
+    "symmetry_worst",
+    "fractal_dimension_worst"
+  ],
+  "groups": {
+    "mean": "Mean Features",
+    "se": "Standard Error Features",
+    "worst": "Worst Features"
+  },
+  "input_spec": {
+    "radius_mean": {
+      "label": "Radius (Mean)",
+      "group": "mean",
+      "unit": "\u00b5m*",
+      "min": 0,
+      "max": 43.0,
+      "step": "any",
+      "required": true,
+      "typical": [
+        9.5292,
+        20.576
+      ],
+      "description": "Mean value. Mean distance from the centre to points on the cell-nucleus perimeter."
+    },
+    "texture_mean": {
+      "label": "Texture (Mean)",
+      "group": "mean",
+      "unit": "grey-scale",
+      "min": 0,
+      "max": 59.0,
+      "step": "any",
+      "required": true,
+      "typical": [
+        13.088,
+        27.15
+      ],
+      "description": "Mean value. Standard deviation of grey-scale values in the image."
+    },
+    "perimeter_mean": {
+      "label": "Perimeter (Mean)",
+      "group": "mean",
+      "unit": "\u00b5m*",
+      "min": 0,
+      "max": 290.0,
+      "step": "any",
+      "required": true,
+      "typical": [
+        60.496,
+        135.82
+      ],
+      "description": "Mean value. Perimeter of the cell nucleus."
+    },
+    "area_mean": {
+      "label": "Area (Mean)",
+      "group": "mean",
+      "unit": "\u00b5m\u00b2*",
+      "min": 0,
+      "max": 3800.0,
+      "step": "any",
+      "required": true,
+      "typical": [
+        275.78,
+        1309.8
+      ],
+      "description": "Mean value. Area of the cell nucleus."
+    },
+    "smoothness_mean": {
+      "label": "Smoothness (Mean)",
+      "group": "mean",
+      "unit": "ratio",
+      "min": 0,
+      "max": 0.25,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.075,
+        0.1188
+      ],
+      "description": "Mean value. Local variation in radius lengths."
+    },
+    "compactness_mean": {
+      "label": "Compactness (Mean)",
+      "group": "mean",
+      "unit": "ratio",
+      "min": 0,
+      "max": 0.52,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.0407,
+        0.2087
+      ],
+      "description": "Mean value. perimeter\u00b2 / area \u2212 1.0"
+    },
+    "concavity_mean": {
+      "label": "Concavity (Mean)",
+      "group": "mean",
+      "unit": "ratio",
+      "min": 0,
+      "max": 0.65,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.005,
+        0.243
+      ],
+      "description": "Mean value. Severity of concave portions of the contour."
+    },
+    "concave points_mean": {
+      "label": "Concave Points (Mean)",
+      "group": "mean",
+      "unit": "ratio",
+      "min": 0,
+      "max": 0.31,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.0056,
+        0.1257
+      ],
+      "description": "Mean value. Number of concave portions of the contour."
+    },
+    "symmetry_mean": {
+      "label": "Symmetry (Mean)",
+      "group": "mean",
+      "unit": "ratio",
+      "min": 0,
+      "max": 0.46,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.1415,
+        0.2307
+      ],
+      "description": "Mean value. Symmetry of the cell nucleus."
+    },
+    "fractal_dimension_mean": {
+      "label": "Fractal Dimension (Mean)",
+      "group": "mean",
+      "unit": "ratio",
+      "min": 0,
+      "max": 0.15,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.0539,
+        0.0761
+      ],
+      "description": "Mean value. 'Coastline approximation' \u2212 1."
+    },
+    "radius_se": {
+      "label": "Radius (Standard Error)",
+      "group": "se",
+      "unit": "\u00b5m*",
+      "min": 0,
+      "max": 4.4,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.1601,
+        0.9595
+      ],
+      "description": "Standard Error value. Mean distance from the centre to points on the cell-nucleus perimeter."
+    },
+    "texture_se": {
+      "label": "Texture (Standard Error)",
+      "group": "se",
+      "unit": "grey-scale",
+      "min": 0,
+      "max": 7.4,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.5401,
+        2.212
+      ],
+      "description": "Standard Error value. Standard deviation of grey-scale values in the image."
+    },
+    "perimeter_se": {
+      "label": "Perimeter (Standard Error)",
+      "group": "se",
+      "unit": "\u00b5m*",
+      "min": 0,
+      "max": 33.0,
+      "step": "any",
+      "required": true,
+      "typical": [
+        1.1328,
+        7.0416
+      ],
+      "description": "Standard Error value. Perimeter of the cell nucleus."
+    },
+    "area_se": {
+      "label": "Area (Standard Error)",
+      "group": "se",
+      "unit": "\u00b5m\u00b2*",
+      "min": 0,
+      "max": 820.0,
+      "step": "any",
+      "required": true,
+      "typical": [
+        11.36,
+        115.8
+      ],
+      "description": "Standard Error value. Area of the cell nucleus."
+    },
+    "smoothness_se": {
+      "label": "Smoothness (Standard Error)",
+      "group": "se",
+      "unit": "ratio",
+      "min": 0,
+      "max": 0.047,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.0037,
+        0.0126
+      ],
+      "description": "Standard Error value. Local variation in radius lengths."
+    },
+    "compactness_se": {
+      "label": "Compactness (Standard Error)",
+      "group": "se",
+      "unit": "ratio",
+      "min": 0,
+      "max": 0.21,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.0079,
+        0.0606
+      ],
+      "description": "Standard Error value. perimeter\u00b2 / area \u2212 1.0"
+    },
+    "concavity_se": {
+      "label": "Concavity (Standard Error)",
+      "group": "se",
+      "unit": "ratio",
+      "min": 0,
+      "max": 0.6,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.0033,
+        0.0789
+      ],
+      "description": "Standard Error value. Severity of concave portions of the contour."
+    },
+    "concave points_se": {
+      "label": "Concave Points (Standard Error)",
+      "group": "se",
+      "unit": "ratio",
+      "min": 0,
+      "max": 0.08,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.0038,
+        0.0229
+      ],
+      "description": "Standard Error value. Number of concave portions of the contour."
+    },
+    "symmetry_se": {
+      "label": "Symmetry (Standard Error)",
+      "group": "se",
+      "unit": "ratio",
+      "min": 0,
+      "max": 0.12,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.0118,
+        0.035
+      ],
+      "description": "Standard Error value. Symmetry of the cell nucleus."
+    },
+    "fractal_dimension_se": {
+      "label": "Fractal Dimension (Standard Error)",
+      "group": "se",
+      "unit": "ratio",
+      "min": 0,
+      "max": 0.045,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.0015,
+        0.008
+      ],
+      "description": "Standard Error value. 'Coastline approximation' \u2212 1."
+    },
+    "radius_worst": {
+      "label": "Radius (Worst)",
+      "group": "worst",
+      "unit": "\u00b5m*",
+      "min": 0,
+      "max": 55.0,
+      "step": "any",
+      "required": true,
+      "typical": [
+        10.534,
+        25.64
+      ],
+      "description": "Worst (mean of 3 largest) value. Mean distance from the centre to points on the cell-nucleus perimeter."
+    },
+    "texture_worst": {
+      "label": "Texture (Worst)",
+      "group": "worst",
+      "unit": "grey-scale",
+      "min": 0,
+      "max": 75.0,
+      "step": "any",
+      "required": true,
+      "typical": [
+        16.574,
+        36.3
+      ],
+      "description": "Worst (mean of 3 largest) value. Standard deviation of grey-scale values in the image."
+    },
+    "perimeter_worst": {
+      "label": "Perimeter (Worst)",
+      "group": "worst",
+      "unit": "\u00b5m*",
+      "min": 0,
+      "max": 380.0,
+      "step": "any",
+      "required": true,
+      "typical": [
+        67.856,
+        171.64
+      ],
+      "description": "Worst (mean of 3 largest) value. Perimeter of the cell nucleus."
+    },
+    "area_worst": {
+      "label": "Area (Worst)",
+      "group": "worst",
+      "unit": "\u00b5m\u00b2*",
+      "min": 0,
+      "max": 6400.0,
+      "step": "any",
+      "required": true,
+      "typical": [
+        331.06,
+        2009.6
+      ],
+      "description": "Worst (mean of 3 largest) value. Area of the cell nucleus."
+    },
+    "smoothness_worst": {
+      "label": "Smoothness (Worst)",
+      "group": "worst",
+      "unit": "ratio",
+      "min": 0,
+      "max": 0.34,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.0957,
+        0.1718
+      ],
+      "description": "Worst (mean of 3 largest) value. Local variation in radius lengths."
+    },
+    "compactness_worst": {
+      "label": "Compactness (Worst)",
+      "group": "worst",
+      "unit": "ratio",
+      "min": 0,
+      "max": 1.6,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.0712,
+        0.5641
+      ],
+      "description": "Worst (mean of 3 largest) value. perimeter\u00b2 / area \u2212 1.0"
+    },
+    "concavity_worst": {
+      "label": "Concavity (Worst)",
+      "group": "worst",
+      "unit": "ratio",
+      "min": 0,
+      "max": 1.9000000000000001,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.0184,
+        0.6824
+      ],
+      "description": "Worst (mean of 3 largest) value. Severity of concave portions of the contour."
+    },
+    "concave points_worst": {
+      "label": "Concave Points (Worst)",
+      "group": "worst",
+      "unit": "ratio",
+      "min": 0,
+      "max": 0.44,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.0243,
+        0.2369
+      ],
+      "description": "Worst (mean of 3 largest) value. Number of concave portions of the contour."
+    },
+    "symmetry_worst": {
+      "label": "Symmetry (Worst)",
+      "group": "worst",
+      "unit": "ratio",
+      "min": 0,
+      "max": 1.0,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.2127,
+        0.4062
+      ],
+      "description": "Worst (mean of 3 largest) value. Symmetry of the cell nucleus."
+    },
+    "fractal_dimension_worst": {
+      "label": "Fractal Dimension (Worst)",
+      "group": "worst",
+      "unit": "ratio",
+      "min": 0,
+      "max": 0.32,
+      "step": "any",
+      "required": true,
+      "typical": [
+        0.0626,
+        0.1195
+      ],
+      "description": "Worst (mean of 3 largest) value. 'Coastline approximation' \u2212 1."
+    }
+  },
+  "labels": {
+    "0": "Benign",
+    "1": "Malignant"
+  },
+  "positive_label": "Malignant",
+  "selected_model": "Support Vector Machine",
+  "model_version": "1.0.0",
+  "unit_note": "* Measurements are computed from a digitized image of a fine-needle aspirate (FNA); size units follow the original dataset's image-based scale.",
+  "examples": [
+    {
+      "label": "Test-set sample (recorded diagnosis: Benign)",
+      "values": {
+        "radius_mean": 11.41,
+        "texture_mean": 10.82,
+        "perimeter_mean": 73.34,
+        "area_mean": 403.3,
+        "smoothness_mean": 0.09373,
+        "compactness_mean": 0.06685,
+        "concavity_mean": 0.03512,
+        "concave points_mean": 0.02623,
+        "symmetry_mean": 0.1667,
+        "fractal_dimension_mean": 0.06113,
+        "radius_se": 0.1408,
+        "texture_se": 0.4607,
+        "perimeter_se": 1.103,
+        "area_se": 10.5,
+        "smoothness_se": 0.00604,
+        "compactness_se": 0.01529,
+        "concavity_se": 0.01514,
+        "concave points_se": 0.00646,
+        "symmetry_se": 0.01344,
+        "fractal_dimension_se": 0.002206,
+        "radius_worst": 12.82,
+        "texture_worst": 15.97,
+        "perimeter_worst": 83.74,
+        "area_worst": 510.5,
+        "smoothness_worst": 0.1548,
+        "compactness_worst": 0.239,
+        "concavity_worst": 0.2102,
+        "concave points_worst": 0.08958,
+        "symmetry_worst": 0.3016,
+        "fractal_dimension_worst": 0.08523
+      }
+    },
+    {
+      "label": "Test-set sample (recorded diagnosis: Malignant)",
+      "values": {
+        "radius_mean": 20.94,
+        "texture_mean": 23.56,
+        "perimeter_mean": 138.9,
+        "area_mean": 1364.0,
+        "smoothness_mean": 0.1007,
+        "compactness_mean": 0.1606,
+        "concavity_mean": 0.2712,
+        "concave points_mean": 0.131,
+        "symmetry_mean": 0.2205,
+        "fractal_dimension_mean": 0.05898,
+        "radius_se": 1.004,
+        "texture_se": 0.8208,
+        "perimeter_se": 6.372,
+        "area_se": 137.9,
+        "smoothness_se": 0.005283,
+        "compactness_se": 0.03908,
+        "concavity_se": 0.09518,
+        "concave points_se": 0.01864,
+        "symmetry_se": 0.02401,
+        "fractal_dimension_se": 0.005002,
+        "radius_worst": 25.58,
+        "texture_worst": 27.0,
+        "perimeter_worst": 165.3,
+        "area_worst": 2010.0,
+        "smoothness_worst": 0.1211,
+        "compactness_worst": 0.3172,
+        "concavity_worst": 0.6991,
+        "concave points_worst": 0.2105,
+        "symmetry_worst": 0.3126,
+        "fractal_dimension_worst": 0.07849
+      }
+    }
+  ]
+}

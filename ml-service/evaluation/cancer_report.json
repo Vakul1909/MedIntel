@@ -1,0 +1,714 @@
+{
+  "disease": "Breast Cancer",
+  "key": "cancer",
+  "generated_at": "2026-12-01T11:52:51+00:00",
+  "sklearn_version": "1.9.1",
+  "dataset": {
+    "name": "Wisconsin Diagnostic Breast Cancer (WDBC)",
+    "source": "UCI Machine Learning Repository (Wolberg, Street & Mangasarian, 1995); loaded from the copy bundled with scikit-learn",
+    "samples": 569,
+    "features": 30,
+    "target": "diagnosis (B = Benign -> 0, M = Malignant -> 1)"
+  },
+  "eda": {
+    "rows": 569,
+    "duplicates": 0,
+    "explicit_missing_values": 0,
+    "class_distribution": {
+      "Benign": 357,
+      "Malignant": 212
+    },
+    "feature_summary": {
+      "radius_mean": {
+        "mean": 14.1273,
+        "std": 3.524,
+        "min": 6.981,
+        "max": 28.11
+      },
+      "texture_mean": {
+        "mean": 19.2896,
+        "std": 4.301,
+        "min": 9.71,
+        "max": 39.28
+      },
+      "perimeter_mean": {
+        "mean": 91.969,
+        "std": 24.299,
+        "min": 43.79,
+        "max": 188.5
+      },
+      "area_mean": {
+        "mean": 654.8891,
+        "std": 351.9141,
+        "min": 143.5,
+        "max": 2501.0
+      },
+      "smoothness_mean": {
+        "mean": 0.0964,
+        "std": 0.0141,
+        "min": 0.0526,
+        "max": 0.1634
+      },
+      "compactness_mean": {
+        "mean": 0.1043,
+        "std": 0.0528,
+        "min": 0.0194,
+        "max": 0.3454
+      },
+      "concavity_mean": {
+        "mean": 0.0888,
+        "std": 0.0797,
+        "min": 0.0,
+        "max": 0.4268
+      },
+      "concave points_mean": {
+        "mean": 0.0489,
+        "std": 0.0388,
+        "min": 0.0,
+        "max": 0.2012
+      },
+      "symmetry_mean": {
+        "mean": 0.1812,
+        "std": 0.0274,
+        "min": 0.106,
+        "max": 0.304
+      },
+      "fractal_dimension_mean": {
+        "mean": 0.0628,
+        "std": 0.0071,
+        "min": 0.05,
+        "max": 0.0974
+      },
+      "radius_se": {
+        "mean": 0.4052,
+        "std": 0.2773,
+        "min": 0.1115,
+        "max": 2.873
+      },
+      "texture_se": {
+        "mean": 1.2169,
+        "std": 0.5516,
+        "min": 0.3602,
+        "max": 4.885
+      },
+      "perimeter_se": {
+        "mean": 2.8661,
+        "std": 2.0219,
+        "min": 0.757,
+        "max": 21.98
+      },
+      "area_se": {
+        "mean": 40.3371,
+        "std": 45.491,
+        "min": 6.802,
+        "max": 542.2
+      },
+      "smoothness_se": {
+        "mean": 0.007,
+        "std": 0.003,
+        "min": 0.0017,
+        "max": 0.0311
+      },
+      "compactness_se": {
+        "mean": 0.0255,
+        "std": 0.0179,
+        "min": 0.0023,
+        "max": 0.1354
+      },
+      "concavity_se": {
+        "mean": 0.0319,
+        "std": 0.0302,
+        "min": 0.0,
+        "max": 0.396
+      },
+      "concave points_se": {
+        "mean": 0.0118,
+        "std": 0.0062,
+        "min": 0.0,
+        "max": 0.0528
+      },
+      "symmetry_se": {
+        "mean": 0.0205,
+        "std": 0.0083,
+        "min": 0.0079,
+        "max": 0.079
+      },
+      "fractal_dimension_se": {
+        "mean": 0.0038,
+        "std": 0.0026,
+        "min": 0.0009,
+        "max": 0.0298
+      },
+      "radius_worst": {
+        "mean": 16.2692,
+        "std": 4.8332,
+        "min": 7.93,
+        "max": 36.04
+      },
+      "texture_worst": {
+        "mean": 25.6772,
+        "std": 6.1463,
+        "min": 12.02,
+        "max": 49.54
+      },
+      "perimeter_worst": {
+        "mean": 107.2612,
+        "std": 33.6025,
+        "min": 50.41,
+        "max": 251.2
+      },
+      "area_worst": {
+        "mean": 880.5831,
+        "std": 569.357,
+        "min": 185.2,
+        "max": 4254.0
+      },
+      "smoothness_worst": {
+        "mean": 0.1324,
+        "std": 0.0228,
+        "min": 0.0712,
+        "max": 0.2226
+      },
+      "compactness_worst": {
+        "mean": 0.2543,
+        "std": 0.1573,
+        "min": 0.0273,
+        "max": 1.058
+      },
+      "concavity_worst": {
+        "mean": 0.2722,
+        "std": 0.2086,
+        "min": 0.0,
+        "max": 1.252
+      },
+      "concave points_worst": {
+        "mean": 0.1146,
+        "std": 0.0657,
+        "min": 0.0,
+        "max": 0.291
+      },
+      "symmetry_worst": {
+        "mean": 0.2901,
+        "std": 0.0619,
+        "min": 0.1565,
+        "max": 0.6638
+      },
+      "fractal_dimension_worst": {
+        "mean": 0.0839,
+        "std": 0.0181,
+        "min": 0.055,
+        "max": 0.2075
+      }
+    },
+    "top_correlations_with_malignancy": [
+      {
+        "feature": "concave points_worst",
+        "correlation": 0.7936
+      },
+      {
+        "feature": "perimeter_worst",
+        "correlation": 0.7829
+      },
+      {
+        "feature": "concave points_mean",
+        "correlation": 0.7766
+      },
+      {
+        "feature": "radius_worst",
+        "correlation": 0.7765
+      },
+      {
+        "feature": "perimeter_mean",
+        "correlation": 0.7426
+      },
+      {
+        "feature": "area_worst",
+        "correlation": 0.7338
+      },
+      {
+        "feature": "radius_mean",
+        "correlation": 0.73
+      },
+      {
+        "feature": "area_mean",
+        "correlation": 0.709
+      },
+      {
+        "feature": "concavity_mean",
+        "correlation": 0.6964
+      },
+      {
+        "feature": "concavity_worst",
+        "correlation": 0.6596
+      }
+    ]
+  },
+  "preprocessing": [
+    "The dataset has no missing values; all 30 features are continuous.",
+    "Diagnosis encoded as Benign = 0, Malignant = 1 (malignant is the positive class).",
+    "StandardScaler is fitted inside the pipeline for Logistic Regression and SVM (scale-sensitive models).",
+    "Random Forest is scale-invariant and uses raw features.",
+    "Stratified 80/20 train/test split with random_state=42."
+  ],
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "train_samples": 455,
+    "test_samples": 114
+  },
+  "cv": {
+    "folds": 5,
+    "strategy": "StratifiedKFold (shuffle, random_state=42) on training set"
+  },
+  "labels": {
+    "0": "Benign",
+    "1": "Malignant"
+  },
+  "models": [
+    {
+      "name": "Logistic Regression",
+      "test": {
+        "accuracy": 0.9649,
+        "precision": 0.975,
+        "recall": 0.9286,
+        "f1": 0.9512,
+        "roc_auc": 0.996
+      },
+      "confusion_matrix": [
+        [
+          71,
+          1
+        ],
+        [
+          3,
+          39
+        ]
+      ],
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.0238
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.9286
+        },
+        {
+          "fpr": 0.0139,
+          "tpr": 0.9286
+        },
+        {
+          "fpr": 0.0139,
+          "tpr": 0.9762
+        },
+        {
+          "fpr": 0.1389,
+          "tpr": 0.9762
+        },
+        {
+          "fpr": 0.1389,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "cv": {
+        "accuracy": {
+          "mean": 0.9736,
+          "std": 0.0149
+        },
+        "precision": {
+          "mean": 0.9771,
+          "std": 0.028
+        },
+        "recall": {
+          "mean": 0.9529,
+          "std": 0.0399
+        },
+        "f1": {
+          "mean": 0.964,
+          "std": 0.0207
+        },
+        "roc_auc": {
+          "mean": 0.9958,
+          "std": 0.0047
+        }
+      }
+    },
+    {
+      "name": "Random Forest",
+      "test": {
+        "accuracy": 0.9737,
+        "precision": 1.0,
+        "recall": 0.9286,
+        "f1": 0.963,
+        "roc_auc": 0.9944
+      },
+      "confusion_matrix": [
+        [
+          72,
+          0
+        ],
+        [
+          3,
+          39
+        ]
+      ],
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.3333
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.4286
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.4524
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.5476
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.5714
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.619
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.9286
+        },
+        {
+          "fpr": 0.0278,
+          "tpr": 0.9286
+        },
+        {
+          "fpr": 0.0278,
+          "tpr": 0.9524
+        },
+        {
+          "fpr": 0.0972,
+          "tpr": 0.9524
+        },
+        {
+          "fpr": 0.0972,
+          "tpr": 0.9762
+        },
+        {
+          "fpr": 0.1111,
+          "tpr": 0.9762
+        },
+        {
+          "fpr": 0.1111,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.125,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.1528,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.1667,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.2222,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.2917,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.3194,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.3472,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.3889,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.5278,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.6111,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 0.7639,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "cv": {
+        "accuracy": {
+          "mean": 0.9604,
+          "std": 0.0164
+        },
+        "precision": {
+          "mean": 0.9584,
+          "std": 0.0221
+        },
+        "recall": {
+          "mean": 0.9353,
+          "std": 0.039
+        },
+        "f1": {
+          "mean": 0.9461,
+          "std": 0.0226
+        },
+        "roc_auc": {
+          "mean": 0.988,
+          "std": 0.0073
+        }
+      }
+    },
+    {
+      "name": "Support Vector Machine",
+      "test": {
+        "accuracy": 0.9737,
+        "precision": 0.9756,
+        "recall": 0.9524,
+        "f1": 0.9639,
+        "roc_auc": 0.9947
+      },
+      "confusion_matrix": [
+        [
+          71,
+          1
+        ],
+        [
+          2,
+          40
+        ]
+      ],
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.0238
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.9286
+        },
+        {
+          "fpr": 0.0139,
+          "tpr": 0.9286
+        },
+        {
+          "fpr": 0.0139,
+          "tpr": 0.9524
+        },
+        {
+          "fpr": 0.0278,
+          "tpr": 0.9524
+        },
+        {
+          "fpr": 0.0278,
+          "tpr": 0.9762
+        },
+        {
+          "fpr": 0.1806,
+          "tpr": 0.9762
+        },
+        {
+          "fpr": 0.1806,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "cv": {
+        "accuracy": {
+          "mean": 0.9758,
+          "std": 0.0082
+        },
+        "precision": {
+          "mean": 0.9773,
+          "std": 0.0209
+        },
+        "recall": {
+          "mean": 0.9588,
+          "std": 0.0399
+        },
+        "f1": {
+          "mean": 0.967,
+          "std": 0.012
+        },
+        "roc_auc": {
+          "mean": 0.9949,
+          "std": 0.005
+        }
+      }
+    }
+  ],
+  "selected_model": "Support Vector Machine",
+  "selection_reason": "Support Vector Machine was selected. Its mean 5-fold cross-validated ROC-AUC on the training set (0.995 \u00b1 0.005) was within 0.005 of the best, and among those close candidates (Logistic Regression, Support Vector Machine) it had the highest mean recall (0.959), which matters most for a screening tool where missed positive cases are costly; Logistic Regression performed comparably. The held-out test set was not used for this choice; it is reported only as an unbiased final estimate.",
+  "feature_importance": {
+    "model": "Random Forest",
+    "values": [
+      {
+        "feature": "perimeter_worst",
+        "importance": 0.1431
+      },
+      {
+        "feature": "area_worst",
+        "importance": 0.1424
+      },
+      {
+        "feature": "concave points_worst",
+        "importance": 0.113
+      },
+      {
+        "feature": "concave points_mean",
+        "importance": 0.0887
+      },
+      {
+        "feature": "radius_worst",
+        "importance": 0.0826
+      },
+      {
+        "feature": "radius_mean",
+        "importance": 0.061
+      },
+      {
+        "feature": "perimeter_mean",
+        "importance": 0.0529
+      },
+      {
+        "feature": "area_mean",
+        "importance": 0.0438
+      },
+      {
+        "feature": "concavity_mean",
+        "importance": 0.0398
+      },
+      {
+        "feature": "area_se",
+        "importance": 0.0322
+      },
+      {
+        "feature": "concavity_worst",
+        "importance": 0.0316
+      },
+      {
+        "feature": "compactness_mean",
+        "importance": 0.0173
+      },
+      {
+        "feature": "texture_worst",
+        "importance": 0.0171
+      },
+      {
+        "feature": "compactness_worst",
+        "importance": 0.0157
+      },
+      {
+        "feature": "smoothness_worst",
+        "importance": 0.014
+      },
+      {
+        "feature": "symmetry_worst",
+        "importance": 0.0139
+      },
+      {
+        "feature": "texture_mean",
+        "importance": 0.0136
+      },
+      {
+        "feature": "radius_se",
+        "importance": 0.0134
+      },
+      {
+        "feature": "perimeter_se",
+        "importance": 0.0098
+      },
+      {
+        "feature": "concavity_se",
+        "importance": 0.0076
+      },
+      {
+        "feature": "smoothness_mean",
+        "importance": 0.006
+      },
+      {
+        "feature": "fractal_dimension_worst",
+        "importance": 0.006
+      },
+      {
+        "feature": "fractal_dimension_se",
+        "importance": 0.0055
+      },
+      {
+        "feature": "symmetry_mean",
+        "importance": 0.0048
+      },
+      {
+        "feature": "texture_se",
+        "importance": 0.0047
+      },
+      {
+        "feature": "compactness_se",
+        "importance": 0.0047
+      },
+      {
+        "feature": "concave points_se",
+        "importance": 0.004
+      },
+      {
+        "feature": "fractal_dimension_mean",
+        "importance": 0.0039
+      },
+      {
+        "feature": "smoothness_se",
+        "importance": 0.0036
+      },
+      {
+        "feature": "symmetry_se",
+        "importance": 0.0031
+      }
+    ]
+  },
+  "plots": [
+    "cancer_class_distribution.png",
+    "cancer_confusion_logistic_regression.png",
+    "cancer_confusion_random_forest.png",
+    "cancer_confusion_support_vector_machine.png",
+    "cancer_correlation.png",
+    "cancer_feature_importance.png",
+    "cancer_metrics.png",
+    "cancer_roc.png"
+  ]
+}

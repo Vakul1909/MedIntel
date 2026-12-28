@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+ml-service/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# environment / secrets
+.env
+.env.*
+!.env.example
+
+# builds & logs
+client/dist/
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# test artefacts
+docs/screenshots/_failure.png
